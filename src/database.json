@@ -1,0 +1,58 @@
+[
+  {
+    "id": 1,
+    "name": "Fifa 23",
+    "price": 1700,
+    "discount": false,
+    "img": "fifa23.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Forza Horizon 5",
+    "price": 1500,
+    "discount": true,
+    "img": "forzahorizon5.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Ghost Of Tsushima",
+    "price": 1400,
+    "discount": false,
+    "img": "ghostoftsushima.jpeg"
+  },
+  {
+    "id": 4,
+    "name": "God Of War",
+    "price": 1000,
+    "discount": true,
+    "img": "godofwar.jpg"
+  },
+  {
+    "id": 5,
+    "name": "Mortal Kombat 11",
+    "price": 300,
+    "discount": true,
+    "img": "mortalkombat.png"
+  },
+  {
+    "id": 6,
+    "name": "Red Dead Redemption 2",
+    "price": 1300,
+    "discount": false,
+    "img": "rdr2.jpg"
+  },
+  {
+    "id": 7,
+    "name": "Spider-man",
+    "price": 500,
+    "discount": true,
+    "img": "spiderman.jpg"
+  },
+  {
+    "id": 8,
+    "name": "The Last Of Us",
+    "price": 1000,
+    "discount": false,
+    "img": "thelastofus.jpg"
+  }
+]
